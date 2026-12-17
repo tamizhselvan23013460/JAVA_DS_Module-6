@@ -16,8 +16,8 @@ To write a java program to implement Tower of Hanoi
 ```
 /*
 Program to to count the number of digits in an integer
-Developed by: VINOTHKUMAR R
-RegisterNumber:  212224040361
+Developed by: TAMIZHSELVAN B
+RegisterNumber:  212223230225
 */
 
 
